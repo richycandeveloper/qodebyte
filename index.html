@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QodeByte Digital Solutions</title>
+
+<!-- Vendor CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+
+/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+
+<!-- Main CSS -->
+<link rel="stylesheet" href="services/assets/css/page.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= HEADER (professional & accessible) ================= -->
+<header id="siteHeader" data-aos="fade-down" role="banner">
+  <div class="container header-inner" role="navigation" aria-label="Main Navigation">
+    <a class="brand" href="index.html">
+      <img src="services/assets/images/logo.png" alt="QodeByte logo" class="brand-logo" onerror="this.style.display='none'">
+      <span class="brand-name">QodeByte</span>
+    </a>
+
+    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+      <span class="lines"></span>
+    </button>
+
+    <nav id="mainNav" class="main-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+
+        <li class="nav-dropdown" aria-haspopup="true">
+          <button class="nav-drop-toggle" aria-expanded="false">Services
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="#0057FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="drop-menu" aria-label="Services">
+            <li><a href="services/web.html">Web Application</a></li>
+            <li><a href="services/uiux.html">UI / UX</a></li>
+            <li><a href="services/socialmedia.html">Social Media</a></li>
+            <li><a href="services/graphics.html">Graphics</a></li>
+            <li><a href="services/app.html">Mobile Apps</a></li>
+            <li><a href="services/branding.html">Branding & Setup</a></li>
+            <li><a href="services/video.html">Video Editing</a></li>
+            <li><a href="services/software.html">Software</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#our-work" class="nav-link">Our Work</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><button id="openQuoteTop" class="btn primary">Get a Quote</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="hero" class="hero" aria-label="Hero" data-aos="fade-up">
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <p class="eyebrow" data-aos="fade-right" data-aos-delay="80">Digital products that convert</p>
+
+      <h1 id="typewriter" data-text="We build digital solutions that make you stand out.">
+        We build digital solutions that make you stand out.
+      </h1>
+
+      <p class="lead" data-aos="fade-right" data-aos-delay="160">
+        Websites · Graphics · Video Editing · Branding — crafted for growing businesses.
+      </p>
+
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="240">
+        <button id="heroQuote" class="btn primary">Get a Free Quote</button>
+        <a href="https://wa.me/YOURCOMPANYNUMBER" class="btn ghost" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="hero-right" data-aos="fade-left" data-aos-delay="320">
+      <div class="hero-card">
+        <img src="services/assets/images/img2.jpg" alt="Team collaborating on product design" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES (grid -> swiper on mobile) ================= -->
+<section id="services" class="services" aria-label="Services" data-aos="fade-up">
+  <div class="container">
+    <div class="services-head">
+      <h2>Our Services</h2>
+      <p class="muted">We offer a complete suite of digital services to elevate your brand.</p>
+    </div>
+
+    <!-- servicesGrid will be converted to swiper on small screens by JS -->
+    <div id="servicesGrid" class="services-grid">
+      <!-- each card includes data-service so JS can prefill the modal -->
+      <article class="service" data-service="Web Application" data-aos="fade-up" data-aos-delay="40" tabindex="0">
+        <img src="services/assets/images/web appimg.jpg" alt="Web Application">
+        <h3>Web App Development</h3>
+        <p>High-performance websites and mobile apps with a focus on user  experience and conversion.</p>
+      </article>
+
+      <article class="service" data-service="UI / UX" data-aos="fade-up" data-aos-delay="80" tabindex="0">
+        <img src="services/assets/images/uiuximg.jpg" alt="UI UX">
+        <h3>UI / UX</h3>
+        <p>User-first interfaces and product flows that convert. </p>
+      </article>
+
+      <article class="service" data-service="Social Media" data-aos="fade-up" data-aos-delay="120" tabindex="0">
+        <img src="services/assets/images/social mediaimg.jpg" alt="Social Media">
+        <h3>Social Media</h3>
+        <p>Content strategy, reels, and audience growth for your platforms.</p>
+      </article>
+
+      <article class="service" data-service="Graphics Subscription" data-aos="fade-up" data-aos-delay="160" tabindex="0">
+        <img src="services/assets/images/graphics desginimg.jpg" alt="Graphics">
+        <h3>Graphics Subscription</h3>
+        <p>unlimited design requests and revisions for a flat monthly fee.</p>
+      </article>
+
+      <article class="service" data-service="Video Editing" data-aos="fade-up" data-aos-delay="200" tabindex="0">
+        <img src="services/assets/images/videoeditinimg.jpg" alt="Video Editing">
+        <h3>Video Editing</h3>
+        <p>professional video editing to make your brand's content shine, short-form & long-form content editing for social and ads.</p>
+      </article>
+
+      <article class="service" data-service="Branding & Setup" data-aos="fade-up" data-aos-delay="240" tabindex="0">
+        <img src="services/assets/images/branding and setupimg.jpg" alt="Branding">
+        <h3>Branding & Setup</h3>
+        <p>comprehensive branding packages to establish a strong market presence , Identity systems, logos and brand guidelines.</p>
+      </article>
+
+      <article class="service" data-service="Mobile Apps" data-aos="fade-up" data-aos-delay="280" tabindex="0">
+        <img src="services/assets/images/appimg.jpg" alt="Mobile Apps">
+        <h3>Mobile Apps</h3>
+        <p>Native/hybrid apps built for performance & scale.</p>
+      </article>
+
+      <article class="service" data-service="Software" data-aos="fade-up" data-aos-delay="320" tabindex="0">
+        <img src="services/assets/images/apiimg.jpg" alt="Software">
+        <h3>Software</h3>
+        <p>Custom software, integrations, and APIs to automate workflows.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Quote Modal (simple) ================= -->
+<div id="quoteModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal-panel" role="document">
+    <button class="modal-close" aria-label="Close quote dialog">&times;</button>
+    <h3>Request a Quote</h3>
+    <form id="quoteForm">
+      <label>
+        Name
+        <input name="name" required placeholder="Your name">
+      </label>
+      <label>
+        Email
+        <input type="email" name="email" required placeholder="you@company.com">
+      </label>
+      <label>
+        Service
+        <input id="modalService" name="service" readonly>
+      </label>
+      <label>
+        Message
+        <textarea name="message" rows="4" placeholder="Tell us about your project"></textarea>
+      </label>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost modal-cancel">Cancel</button>
+        <button type="submit" class="btn primary">Send Request</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<!-- WHY CHOOSE US -->
+<section id="services" class="services" aria-label="Services" data-aos="fade-up">
+  <div class="container">
+    <div class="services-head">
+      <h2>why choose qodebyte</h2>
+     
+    </div>
+<section id="why-us" data-aos="fade-up" class="why-us-section">
+  <div class="container">
+    <p class="section-intro">We are dedicated to providing top-tier digital solutions tht helps <br> your business grow and succeed in a competitive market.</p>
+    <div class="grid features-grid">
+      <div class="card feature-card" data-aos="fade-right" data-aos-delay="100">
+        <img src="services/assets/images/fastdeliverimg.jpg" alt="Fast Delivery">
+        <h3>Fast Delivery</h3>
+        <p>We deliver high-quality work on time every time, without compromising on quality.</p>
+      </div>
+      <div class="card feature-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="services/assets/images/clean uiimg.jpg" alt="Clean UI/UX">
+        <h3>Clean UI/UX</h3>
+        <p>our designs are modern, intuitive, and focused on providing the best user experience.</p>
+      </div>
+      <div class="card feature-card" data-aos="fade-up" data-aos-delay="300">
+        <img src="services/assets/images/affordableimg.jpg" alt="Affordable Plans">
+        <h3>Affordable Plans</h3>
+        <p>get access to premium digital services with our flexible and budget -friendly plans.</p>
+      </div>
+      <div class="card feature-card" data-aos="fade-left" data-aos-delay="400">
+        <img src="services/assets/images/priorityimg.jpg" alt="Priority Support">
+        <h3>Priority Support</h3>
+        <p> our dedicated team is here to assist you at every step your project.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR WORK (Swiper) -->
+<section id="our-work" data-aos="fade-up" class="our-work-section">
+  <div class="container">
+    <h2 class="section-title">Our Work</h2>
+    <p class="section-intro">A glimpse into the quality and creativity we bring to every project .</p>
+
+    <!-- Swiper Slider -->
+    <div class="swiper our-work-swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide card" data-aos="fade-right" data-aos-delay="100">
+          <img src="services/assets/images/cop.jpg.png" alt="Corporate Website">
+          <h3>Corporate Website</h3>
+          <p>web development</p>
+        </div>
+        <div class="swiper-slide card" data-aos="fade-up" data-aos-delay="200">
+          <img src="services/assets/images/mobilapp.jpg.png" alt="Mobile App Branding">
+          <h3>Mobile App Branding</h3>
+          <p>Graphics Subscription</p>
+        </div>
+        <div class="swiper-slide card" data-aos="fade-left" data-aos-delay="300">
+          <img src="services/assets/images/analytics.jpg.png" alt="Analytics Dashboard">
+          <h3>Analytics Dashboard</h3>
+          <p>Web development</p>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="swiper-pagination"></div>
+
+      <!-- Navigation -->
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+
+    <!-- Footer below swiper -->
+    <div class="portfolio-footer">
+      <a href="#" class="btn-primary">View Full Portfolio</a>
+      <img src="services/assets/images/second logo.jpg.jpg" alt="Secondary Logo" height="40">
+    </div>
+  </div>
+</section>
+
+
+<!-- PRICING PLANS -->
+<section id="pricing" data-aos="fade-up" class="pricing-section">
+  <div class="container">
+    <p class="section-intro">Choose the perfect plan for your website needs. Simple, transparent, and affordable.</p>
+    <div class="grid pricing-grid">
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <h3>Start</h3>
+        <p class="price">$499 — One-time payment</p>
+        <ul>
+          <li>3-page website</li>
+          <li>Responsive Design</li>
+          <li>Contact Form</li>
+          <li>Basic SEO</li>
+        </ul>
+        <button class="btn-primary">Choose Plan</button>
+      </div>
+      <div class="card popular" data-aos="fade-up" data-aos-delay="200">
+        <h3>Standard</h3>
+        <p class="price">$999 — One-time payment</p>
+        <ul>
+          <li>5–8 page website</li>
+          <li>Custom Design</li>
+          <li>CMS Integration</li>
+          <li>Advanced SEO</li>
+        </ul>
+        <button class="btn-primary">Choose Plan</button>
+      </div>
+      <div class="card" data-aos="fade-up" data-aos-delay="300">
+        <h3>Premium</h3>
+        <p class="price">$1999+ — One-time payment</p>
+        <ul>
+          <li>10+ page website</li>
+          <li>E-commerce functionality</li>
+          <li>API Integrations</li>
+          <li>Priority Support</li>
+        </ul>
+        <button class="btn-primary">Choose Plan</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how-it-works" data-aos="fade-up" class="how-it-works-section">
+  <div class="container">
+    <h2 class="section-title">How It Works</h2>
+    <p class="section-intro">Our streamlined process ensures efficiency and quality for every project.</p>
+
+    <div class="grid steps-grid">
+      <div class="step card" data-aos="fade-up" data-aos-delay="100">
+        <img src="services/assets/images/book a call1.jpg" alt="Book a Call">
+        <h4> 1.  Book a Call</h4>
+        <p>Schedule a free consultation to discuss your project.</p>
+      </div>
+      <div class="step card" data-aos="fade-up" data-aos-delay="200">
+        <img src="services/assets/images/shareimg.jpg" alt="Share Your Idea">
+        <h4>2.   Share Your Idea</h4>
+        <p>Communicate your vision with our team.</p>
+      </div>
+      <div class="step card" data-aos="fade-up" data-aos-delay="300">
+        <img src="services/assets/images/deliveryimg.jp" alt="Delivery & Support">
+        <h4>Delivery & Support</h4>
+        <p>3.    We deliver and provide ongoing assistance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- READY TO ELEVATE -->
+<section id="cta-elevate" data-aos="zoom-in" class="cta-elevate-section">
+  <div class="overlay"></div>
+  <div class="container">
+    <h1>Ready to Elevate Your Brand?</h1>
+    <p>lets build something amazing together . Contact us today for a free consultation and see how we can help your business shine in the digital world.</p>
+    <button class="btn-primary" id="ctaQuoteElevate">Get a Free Quote</button>
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="testimonials-section">
+  <div class="container">
+    <h2 class="section-title" data-aos="fade-right">What Our Clients Say</h2>
+    <p>Real stories from businesses we've helped to succeed</p>
+    <div class="grid testimonials-grid">
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Excellent work and communication!"</p>
+        <div class="client-info">
+          <img src="services/assets/images/ceo1 img.jpg" alt="Jane Doe">
+          <h4 class="client-name">Jane Doe</h4>
+          <p class="atom"> creative ventures</p>
+        </div>
+      </div>
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Delivered our project on time with amazing quality."</p>
+        <div class="client-info">
+          <img src="services/assets/images/ceo2img.jpg" alt="John Smith">
+          <h4 class="client-name">John Smith</h4>
+          <p class="atom"> Director, Growth Co</p>
+        </div>
+      </div>
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Highly recommend QodeByte for digital solutions."</p>
+        <div class="client-info">
+          <img src="services/assets/images/ceo3img3.jpg" alt="Sarah Lee">
+          <h4 class="client-name">Sarah Lee</h4>
+          <p class="atom">innovate Inc</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section" data-aos="fade-up">
+  <div class="container footer-container">
+    <div class="footer-top">
+      <!-- Left side: Logo & Services -->
+      <div class="footer-left">
+        <div class="footer-logo">
+          <img src="services/assets/images/second logo.jpg.jpg" alt="QodeByte Logo" height="50">
+          <p>Digital solutions that make you stand out.</p>
+        </div>
+        <div class="footer-services">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Graphics</a></li>
+            <li><a href="#services">Video Editing</a></li>
+            <li><a href="#services">Branding</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Right side: About, Portfolio, Contact, Socials -->
+      <div class="footer-right">
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about-us">About Us</a></li>
+            <li><a href="#our-work">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>Email: info@qodebyte.com</p>
+          <p>Phone: +123 456 7890</p>
+        </div>
+
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <a href="#"><img src="assets/icons/facebook.png" alt="Facebook"></a>
+          <a href="#"><img src="assets/icons/twitter.png" alt="Twitter"></a>
+          <a href="#"><img src="assets/icons/instagram.png" alt="Instagram"></a>
+          <a href="https://wa.me/YOURCOMPANYNUMBER"><img src="assets/icons/whatsapp.png" alt="WhatsApp"></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom row: copyright -->
+    <div class="footer-bottom">
+      <p>© 2024 QodeByte Digital Solutions. All rights reserved.</p>
+      <button id="backToTop" class="btn-primary">↑ Top</button>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Vendor JS -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+<!-- Main JS -->
+<script src="services/assets/js/page.js"></script>
+
+</body>
+</html>
